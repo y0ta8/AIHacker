@@ -1,0 +1,15 @@
+# Python virtual environment
+Tools A/venv/
+venv/
+__pycache__/
+*.pyc
+*.log
+
+# Reports (keep sample only)
+Tools A/*/dump/
+Tools A/*/results.txt
+reports/full_scan.json
+
+# OS files
+.DS_Store
+Thumbs.db

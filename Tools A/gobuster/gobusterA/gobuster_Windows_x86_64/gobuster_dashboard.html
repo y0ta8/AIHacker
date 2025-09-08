@@ -1,0 +1,19 @@
+html_file = dashboard_csv.parent / "gobuster_dashboard.html"
+
+html_content = "<html><body><table border='1'><tr>"
+for col in fieldnames:
+    html_content += f"<th>{col}</th>"
+html_content += "</tr>"
+
+for row in enhanced_rows:
+    html_content += "<tr>"
+    for col in fieldnames:
+        html_content += f"<td>{row[col]}</td>"
+    html_content += "</tr>"
+
+html_content += "</table></body></html>"
+
+with html_file.open("w", encoding="utf-8") as f:
+    f.write(html_content)
+
+print(f"[+] Dashboard HTML preview saved to {html_file}")

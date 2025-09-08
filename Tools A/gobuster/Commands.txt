@@ -1,0 +1,30 @@
+DNS mode: 
+gobuster dns -d domain.tld -t 50 -w subdomains.txt -i -o result.txt
+
+-d -> domain
+-w -> wordlist
+-t -> thread
+-o -> output
+-i -> show ip address
+
+
+
+Dir mode:
+gobuster dir -u https://www.target.com -w wordlist.txt -o result.txt
+
+-u -> url
+-w -> wordlist
+-o -> output
+
+
+
+Fuzz mode:
+gobuster fuzz -u https://target.com/FUZZ -w wordlist.txt -o result.txt -b 302
+
+-u -> url
+-w -> wordlist
+-b -> status code filter
+-o -> output
+
+
+Reference: https://github.com/OJ/gobuster

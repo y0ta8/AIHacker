@@ -1,0 +1,18 @@
+# Nmap 7.92 scan initiated Fri May  9 02:54:24 2025 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -p 1-1000 -oN nmap-p.txt kodpit.com
+Nmap scan report for kodpit.com (93.113.62.157)
+Host is up (0.11s latency).
+Not shown: 818 filtered tcp ports (no-response), 171 filtered tcp ports (host-prohibited)
+PORT    STATE  SERVICE
+21/tcp  open   ftp
+22/tcp  open   ssh
+53/tcp  open   domain
+80/tcp  open   http
+110/tcp open   pop3
+143/tcp open   imap
+443/tcp open   https
+579/tcp closed decbsrv
+587/tcp open   submission
+993/tcp open   imaps
+995/tcp open   pop3s
+
+# Nmap done at Fri May  9 03:00:24 2025 -- 1 IP address (1 host up) scanned in 359.46 seconds

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.92 scan initiated Fri May  9 02:46:19 2025 as: &quot;C:\\Program Files (x86)\\Nmap\\nmap.exe&quot; -p 1-1000 -oX nmap-p.xml tugay.com.tr -->
+<nmaprun scanner="nmap" args="&quot;C:\\Program Files (x86)\\Nmap\\nmap.exe&quot; -p 1-1000 -oX nmap-p.xml tugay.com.tr" start="1746742579" startstr="Fri May  9 02:46:19 2025" version="7.92" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="1000" services="1-1000"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="93.113.62.168" addrtype="ipv4"/>
+<hostnames>
+<hostname name="tugay.com.tr" type="user"/>
+</hostnames>
+</hosthint>
+<host starttime="1746742596" endtime="1746742819"><status state="up" reason="echo-reply" reason_ttl="47"/>
+<address addr="93.113.62.168" addrtype="ipv4"/>
+<hostnames>
+<hostname name="tugay.com.tr" type="user"/>
+</hostnames>
+<ports><extraports state="filtered" count="988">
+<extrareasons reason="no-response" count="905" proto="tcp" ports="1-7,9-13,15-20,24-45,47-52,54-71,73-77,79,81-85,87-88,90-101,103,106-109,111-112,114-125,129-134,136-137,140-142,144-198,200,202-208,210-272,274-298,300-309,311-332,334-340,342-354,356,358-367,369-373,375-379,381-392,394-400,403-405,407-408,410-422,424-442,444-449,451-464,466-478,480-510,513-530,532-540,542-569,571-578,580-583,585-586,588-590,592-605,608-623,625-630,632-643,646-655,657-671,674-686,688-694,696,699-725,727-741,743-765,767-774,776-787,789-795,798-805,807-808,812-825,827-848,850-893,895-921,923-928,930-937,939-940,942-946,948-956,958-965,967-977,979-981,983-989,991-992,994,996-1000"/>
+<extrareasons reason="host-prohibited" count="83" proto="tcp" ports="8,14,23,46,72,78,86,89,102,104-105,113,126-128,135,138-139,199,201,209,273,299,310,333,341,355,357,368,374,380,393,401-402,406,409,423,450,479,511-512,531,541,570,584,591,606-607,624,631,644-645,656,672-673,687,695,697-698,726,742,766,775,788,796-797,806,809-811,826,849,894,922,929,938,941,947,957,966,978,982,990"/>
+</extraports>
+<port protocol="tcp" portid="21"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="ftp" method="table" conf="3"/></port>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="ssh" method="table" conf="3"/></port>
+<port protocol="tcp" portid="53"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="domain" method="table" conf="3"/></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="http" method="table" conf="3"/></port>
+<port protocol="tcp" portid="110"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="pop3" method="table" conf="3"/></port>
+<port protocol="tcp" portid="143"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="imap" method="table" conf="3"/></port>
+<port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="https" method="table" conf="3"/></port>
+<port protocol="tcp" portid="465"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="smtps" method="table" conf="3"/></port>
+<port protocol="tcp" portid="579"><state state="closed" reason="reset" reason_ttl="48"/><service name="decbsrv" method="table" conf="3"/></port>
+<port protocol="tcp" portid="587"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="submission" method="table" conf="3"/></port>
+<port protocol="tcp" portid="993"><state state="open" reason="syn-ack" reason_ttl="48"/><service name="imaps" method="table" conf="3"/></port>
+<port protocol="tcp" portid="995"><state state="open" reason="syn-ack" reason_ttl="48"/><service name="pop3s" method="table" conf="3"/></port>
+</ports>
+<times srtt="119527" rttvar="10255" to="160547"/>
+</host>
+<runstats><finished time="1746742819" timestr="Fri May  9 02:50:19 2025" summary="Nmap done at Fri May  9 02:50:19 2025; 1 IP address (1 host up) scanned in 240.21 seconds" elapsed="240.21" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

@@ -1,0 +1,4 @@
+# Nmap 7.92 scan initiated Fri May  9 09:25:01 2025 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sP -oN nmap-sP.txt hackercan.com
+Nmap scan report for hackercan.com (93.113.62.163)
+Host is up (0.11s latency).
+# Nmap done at Fri May  9 09:25:18 2025 -- 1 IP address (1 host up) scanned in 16.89 seconds

@@ -1,0 +1,34 @@
+# Nmap 7.92 scan initiated Fri May  9 10:03:03 2025 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sS -oN nmap-sS.txt hackercan.com
+Nmap scan report for hackercan.com (93.113.62.163)
+Host is up (0.12s latency).
+Not shown: 923 filtered tcp ports (no-response), 50 filtered tcp ports (host-prohibited)
+PORT      STATE  SERVICE
+21/tcp    open   ftp
+22/tcp    open   ssh
+53/tcp    open   domain
+80/tcp    open   http
+110/tcp   open   pop3
+143/tcp   open   imap
+443/tcp   open   https
+587/tcp   open   submission
+993/tcp   open   imaps
+995/tcp   open   pop3s
+3306/tcp  open   mysql
+8080/tcp  closed http-proxy
+8443/tcp  closed https-alt
+49153/tcp closed unknown
+49157/tcp closed unknown
+49158/tcp closed unknown
+49159/tcp closed unknown
+49176/tcp closed unknown
+49400/tcp closed compaqdiag
+50002/tcp closed iiimsf
+50300/tcp closed unknown
+54045/tcp closed unknown
+60443/tcp closed unknown
+61532/tcp closed unknown
+62078/tcp closed iphone-sync
+64680/tcp closed unknown
+65000/tcp closed unknown
+
+# Nmap done at Fri May  9 10:04:06 2025 -- 1 IP address (1 host up) scanned in 63.49 seconds

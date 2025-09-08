@@ -1,0 +1,36 @@
+{
+    "target": "http://testphp.vulnweb.com",
+    "scan_date": "2025-09-04 14:39:13.393691",
+    "results": [
+        {
+            "tool": "gobuster",
+            "output_file": "reports\\gobuster_result.txt"
+        },
+        {
+            "tool": "sqlmap",
+            "skipped": true
+        },
+        {
+            "tool": "hydra",
+            "skipped": true
+        },
+        {
+            "tool": "xsstrike",
+            "skipped": true
+        },
+        {
+            "tool": "passive_scan",
+            "target": "http://testphp.vulnweb.com",
+            "issues": [
+                {
+                    "missing_headers": [
+                        "X-Frame-Options",
+                        "Content-Security-Policy",
+                        "X-Content-Type-Options",
+                        "Strict-Transport-Security"
+                    ]
+                }
+            ]
+        }
+    ]
+}

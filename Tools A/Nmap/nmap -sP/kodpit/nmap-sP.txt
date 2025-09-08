@@ -1,0 +1,4 @@
+# Nmap 7.92 scan initiated Fri May  9 09:25:43 2025 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sP -oN nmap-sP.txt kodpit.com
+Nmap scan report for kodpit.com (93.113.62.157)
+Host is up (0.10s latency).
+# Nmap done at Fri May  9 09:26:01 2025 -- 1 IP address (1 host up) scanned in 17.32 seconds

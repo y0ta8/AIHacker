@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.92 scan initiated Fri May  9 09:26:06 2025 as: &quot;C:\\Program Files (x86)\\Nmap\\nmap.exe&quot; -sP -oX nmap-sP.xml kodpit.com -->
+<nmaprun scanner="nmap" args="&quot;C:\\Program Files (x86)\\Nmap\\nmap.exe&quot; -sP -oX nmap-sP.xml kodpit.com" start="1746766566" startstr="Fri May  9 09:26:06 2025" version="7.92" xmloutputversion="1.05">
+<verbose level="0"/>
+<debugging level="0"/>
+<host><status state="up" reason="syn-ack" reason_ttl="48"/>
+<address addr="93.113.62.157" addrtype="ipv4"/>
+<hostnames>
+<hostname name="kodpit.com" type="user"/>
+</hostnames>
+<times srtt="104000" rttvar="104000" to="520000"/>
+</host>
+<runstats><finished time="1746766583" timestr="Fri May  9 09:26:23 2025" summary="Nmap done at Fri May  9 09:26:23 2025; 1 IP address (1 host up) scanned in 16.88 seconds" elapsed="16.88" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

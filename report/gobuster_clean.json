@@ -1,0 +1,86 @@
+[
+    {
+        "path": "/CVS/EntriesCVS/Entries",
+        "status": "200",
+        "redirect": null,
+        "size": "1"
+    },
+    {
+        "path": "/CVSCVS",
+        "status": "301",
+        "redirect": null,
+        "size": "169"
+    },
+    {
+        "path": "/CVS/RootCVS/Root",
+        "status": "200",
+        "redirect": null,
+        "size": "1"
+    },
+    {
+        "path": "/CVS/RepositoryCVS/Repository",
+        "status": "200",
+        "redirect": null,
+        "size": "8"
+    },
+    {
+        "path": "/adminadmin",
+        "status": "301",
+        "redirect": null,
+        "size": "169"
+    },
+    {
+        "path": "/cgi-bincgi-bin",
+        "status": "403",
+        "redirect": null,
+        "size": "276"
+    },
+    {
+        "path": "/cgi-bin/cgi-bin/",
+        "status": "403",
+        "redirect": null,
+        "size": "276"
+    },
+    {
+        "path": "/crossdomain.xmlcrossdomain.xml",
+        "status": "200",
+        "redirect": null,
+        "size": "224"
+    },
+    {
+        "path": "/favicon.icofavicon.ico",
+        "status": "200",
+        "redirect": null,
+        "size": "894"
+    },
+    {
+        "path": "/imagesimages",
+        "status": "301",
+        "redirect": null,
+        "size": "169"
+    },
+    {
+        "path": "/index.phpindex.php",
+        "status": "200",
+        "redirect": null,
+        "size": "4958"
+    },
+    {
+        "path": "/picturespictures",
+        "status": "301",
+        "redirect": null,
+        "size": "169"
+    },
+    {
+        "path": "/securedsecured",
+        "status": "301",
+        "redirect": null,
+        "size": "169"
+    },
+    {
+        "path": "/vendorvendor",
+        "status": "301",
+        "redirect": null,
+        "size": "169"
+    }
+]

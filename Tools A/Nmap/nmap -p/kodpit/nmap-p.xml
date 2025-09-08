@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.92 scan initiated Fri May  9 02:52:05 2025 as: &quot;C:\\Program Files (x86)\\Nmap\\nmap.exe&quot; -p 1-1000 -oX nmap-p.xml kodpit.com -->
+<nmaprun scanner="nmap" args="&quot;C:\\Program Files (x86)\\Nmap\\nmap.exe&quot; -p 1-1000 -oX nmap-p.xml kodpit.com" start="1746742925" startstr="Fri May  9 02:52:05 2025" version="7.92" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="1000" services="1-1000"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="93.113.62.157" addrtype="ipv4"/>
+<hostnames>
+<hostname name="kodpit.com" type="user"/>
+</hostnames>
+</hosthint>
+<host starttime="1746742943" endtime="1746743056"><status state="up" reason="syn-ack" reason_ttl="47"/>
+<address addr="93.113.62.157" addrtype="ipv4"/>
+<hostnames>
+<hostname name="kodpit.com" type="user"/>
+</hostnames>
+<ports><extraports state="filtered" count="988">
+<extrareasons reason="no-response" count="927" proto="tcp" ports="1-20,24-29,32-52,55-56,58-79,81-85,87-89,91,93-104,106-109,112-120,122,124-125,127-128,131-134,136-140,142,144-205,207-209,212-255,257-285,287-288,290-337,339-341,343,345-362,364-381,383-392,394-408,410-437,439-441,444,446-449,451-461,463-464,466-475,477-480,484-495,497-536,538-578,580-586,588-602,604-613,615-628,630-637,639-646,648-660,662-664,666-683,685-686,688-765,768-775,777-798,800-812,814,816,818-820,822-910,912-935,937-941,943-992,994,996-1000"/>
+<extrareasons reason="host-prohibited" count="61" proto="tcp" ports="23,30-31,54,57,86,90,92,105,111,121,123,126,129-130,135,141,206,210-211,256,286,289,338,342,344,363,382,393,409,438,442,445,450,462,476,481-483,496,537,603,614,629,638,647,661,665,684,687,766-767,776,799,813,815,817,821,911,936,942"/>
+</extraports>
+<port protocol="tcp" portid="21"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="ftp" method="table" conf="3"/></port>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="48"/><service name="ssh" method="table" conf="3"/></port>
+<port protocol="tcp" portid="53"><state state="open" reason="syn-ack" reason_ttl="48"/><service name="domain" method="table" conf="3"/></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="http" method="table" conf="3"/></port>
+<port protocol="tcp" portid="110"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="pop3" method="table" conf="3"/></port>
+<port protocol="tcp" portid="143"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="imap" method="table" conf="3"/></port>
+<port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="48"/><service name="https" method="table" conf="3"/></port>
+<port protocol="tcp" portid="465"><state state="open" reason="syn-ack" reason_ttl="48"/><service name="smtps" method="table" conf="3"/></port>
+<port protocol="tcp" portid="579"><state state="closed" reason="reset" reason_ttl="47"/><service name="decbsrv" method="table" conf="3"/></port>
+<port protocol="tcp" portid="587"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="submission" method="table" conf="3"/></port>
+<port protocol="tcp" portid="993"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="imaps" method="table" conf="3"/></port>
+<port protocol="tcp" portid="995"><state state="open" reason="syn-ack" reason_ttl="48"/><service name="pop3s" method="table" conf="3"/></port>
+</ports>
+<times srtt="110739" rttvar="5661" to="133383"/>
+</host>
+<runstats><finished time="1746743056" timestr="Fri May  9 02:54:16 2025" summary="Nmap done at Fri May  9 02:54:16 2025; 1 IP address (1 host up) scanned in 131.60 seconds" elapsed="131.60" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

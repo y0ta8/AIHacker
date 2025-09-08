@@ -1,0 +1,4 @@
+# Nmap 7.92 scan initiated Fri May  9 09:27:21 2025 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sP -oN nmap-sP.txt tugay.com.tr
+Nmap scan report for tugay.com.tr (93.113.62.168)
+Host is up (0.31s latency).
+# Nmap done at Fri May  9 09:27:39 2025 -- 1 IP address (1 host up) scanned in 17.35 seconds

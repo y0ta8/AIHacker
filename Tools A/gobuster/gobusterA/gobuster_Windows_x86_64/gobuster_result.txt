@@ -1,0 +1,14 @@
+/CVS/EntriesCVS/Entries         [32m (Status: 200)[0m [Size: 1]
+/CVSCVS                 [36m (Status: 301)[0m [Size: 169][34m [--> http://testphp.vulnweb.com/CVS/][0m
+/CVS/RootCVS/Root            [32m (Status: 200)[0m [Size: 1]
+/CVS/RepositoryCVS/Repository      [32m (Status: 200)[0m [Size: 8]
+/adminadmin               [36m (Status: 301)[0m [Size: 169][34m [--> http://testphp.vulnweb.com/admin/][0m
+/cgi-bincgi-bin             [33m (Status: 403)[0m [Size: 276]
+/cgi-bin/cgi-bin/            [33m (Status: 403)[0m [Size: 276]
+/crossdomain.xmlcrossdomain.xml     [32m (Status: 200)[0m [Size: 224]
+/favicon.icofavicon.ico         [32m (Status: 200)[0m [Size: 894]
+/imagesimages              [36m (Status: 301)[0m [Size: 169][34m [--> http://testphp.vulnweb.com/images/][0m
+/index.phpindex.php           [32m (Status: 200)[0m [Size: 4958]
+/picturespictures            [36m (Status: 301)[0m [Size: 169][34m [--> http://testphp.vulnweb.com/pictures/][0m
+/securedsecured             [36m (Status: 301)[0m [Size: 169][34m [--> http://testphp.vulnweb.com/secured/][0m
+/vendorvendor              [36m (Status: 301)[0m [Size: 169][34m [--> http://testphp.vulnweb.com/vendor/][0m

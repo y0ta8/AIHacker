@@ -1,0 +1,6 @@
+URL,Status
+http://testphp.vulnweb.com/login,404
+http://testphp.vulnweb.com/images,200
+http://testphp.vulnweb.com/CVS,200
+http://testphp.vulnweb.com/vendor,200
+http://testphp.vulnweb.com/admin,200

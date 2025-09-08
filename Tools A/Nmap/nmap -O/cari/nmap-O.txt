@@ -1,0 +1,15 @@
+# Nmap 7.92 scan initiated Fri May  9 04:15:18 2025 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -O -oN nmap-O.txt cari.com.tr
+Nmap scan report for cari.com.tr (104.21.46.183)
+Host is up (0.13s latency).
+Other addresses for cari.com.tr (not scanned): 172.67.141.95
+Not shown: 999 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+8080/tcp open  http-proxy
+Warning: OSScan results may be unreliable because we could not find at least 1 open and 1 closed port
+Device type: WAP|phone
+Running: Linux 2.4.X|2.6.X, Sony Ericsson embedded
+OS CPE: cpe:/o:linux:linux_kernel:2.4.20 cpe:/o:linux:linux_kernel:2.6.22 cpe:/h:sonyericsson:u8i_vivaz
+OS details: Tomato 1.28 (Linux 2.4.20), Tomato firmware (Linux 2.6.22), Sony Ericsson U8i Vivaz mobile phone
+
+OS detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri May  9 04:19:13 2025 -- 1 IP address (1 host up) scanned in 236.36 seconds

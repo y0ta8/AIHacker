@@ -1,0 +1,15 @@
+path,status,redirect,size
+/CVS/EntriesCVS/Entries,200,,1
+/CVSCVS,301,,169
+/CVS/RootCVS/Root,200,,1
+/CVS/RepositoryCVS/Repository,200,,8
+/adminadmin,301,,169
+/cgi-bincgi-bin,403,,276
+/cgi-bin/cgi-bin/,403,,276
+/crossdomain.xmlcrossdomain.xml,200,,224
+/favicon.icofavicon.ico,200,,894
+/imagesimages,301,,169
+/index.phpindex.php,200,,4958
+/picturespictures,301,,169
+/securedsecured,301,,169
+/vendorvendor,301,,169

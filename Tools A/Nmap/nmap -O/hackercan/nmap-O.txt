@@ -1,0 +1,25 @@
+# Nmap 7.92 scan initiated Fri May  9 04:20:15 2025 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -O -oN nmap-O.txt hackercan.com
+Nmap scan report for hackercan.com (93.113.62.163)
+Host is up (0.11s latency).
+Not shown: 856 filtered tcp ports (host-prohibited), 75 filtered tcp ports (no-response), 57 closed tcp ports (reset)
+PORT     STATE SERVICE
+21/tcp   open  ftp
+22/tcp   open  ssh
+53/tcp   open  domain
+80/tcp   open  http
+110/tcp  open  pop3
+143/tcp  open  imap
+443/tcp  open  https
+465/tcp  open  smtps
+587/tcp  open  submission
+993/tcp  open  imaps
+995/tcp  open  pop3s
+3306/tcp open  mysql
+Device type: general purpose|storage-misc|firewall
+Running (JUST GUESSING): Linux 4.X|3.X|2.6.X (94%), Synology DiskStation Manager 5.X (87%), WatchGuard Fireware 11.X (87%), FreeBSD 6.X (86%)
+OS CPE: cpe:/o:linux:linux_kernel:4.4 cpe:/o:linux:linux_kernel:3 cpe:/o:linux:linux_kernel:2.6.32 cpe:/o:linux:linux_kernel cpe:/a:synology:diskstation_manager:5.1 cpe:/o:watchguard:fireware:11.8 cpe:/o:freebsd:freebsd:6.2
+Aggressive OS guesses: Linux 4.4 (94%), Linux 3.10 - 3.12 (93%), Linux 4.9 (92%), Linux 4.0 (89%), Linux 3.8 (89%), Linux 3.10 (88%), Linux 3.10 - 3.16 (88%), Linux 2.6.32 (88%), Linux 3.11 - 4.1 (87%), Linux 2.6.39 (87%)
+No exact OS matches for host (test conditions non-ideal).
+
+OS detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Fri May  9 04:38:04 2025 -- 1 IP address (1 host up) scanned in 1069.19 seconds

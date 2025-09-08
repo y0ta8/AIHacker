@@ -1,0 +1,19 @@
+# Nmap 7.92 scan initiated Fri May  9 09:28:26 2025 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sS -oN nmap-sS.txt tugay.com.tr
+Nmap scan report for tugay.com.tr (93.113.62.168)
+Host is up (0.12s latency).
+Not shown: 602 filtered tcp ports (host-prohibited), 348 filtered tcp ports (no-response), 38 closed tcp ports (reset)
+PORT     STATE SERVICE
+21/tcp   open  ftp
+22/tcp   open  ssh
+53/tcp   open  domain
+80/tcp   open  http
+110/tcp  open  pop3
+143/tcp  open  imap
+443/tcp  open  https
+465/tcp  open  smtps
+587/tcp  open  submission
+993/tcp  open  imaps
+995/tcp  open  pop3s
+3306/tcp open  mysql
+
+# Nmap done at Fri May  9 09:42:24 2025 -- 1 IP address (1 host up) scanned in 838.29 seconds

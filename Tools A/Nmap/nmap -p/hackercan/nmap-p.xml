@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.92 scan initiated Fri May  9 02:39:44 2025 as: &quot;C:\\Program Files (x86)\\Nmap\\nmap.exe&quot; -p 1-1000 -oX nmap-p.xml hackercan.com -->
+<nmaprun scanner="nmap" args="&quot;C:\\Program Files (x86)\\Nmap\\nmap.exe&quot; -p 1-1000 -oX nmap-p.xml hackercan.com" start="1746742184" startstr="Fri May  9 02:39:44 2025" version="7.92" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="1000" services="1-1000"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="93.113.62.163" addrtype="ipv4"/>
+<hostnames>
+<hostname name="hackercan.com" type="user"/>
+</hostnames>
+</hosthint>
+<host starttime="1746742201" endtime="1746742231"><status state="up" reason="syn-ack" reason_ttl="47"/>
+<address addr="93.113.62.163" addrtype="ipv4"/>
+<hostnames>
+<hostname name="hackercan.com" type="user"/>
+</hostnames>
+<ports><extraports state="filtered" count="990">
+<extrareasons reason="no-response" count="958" proto="tcp" ports="1-20,24-52,54-79,81,83-90,92-109,112-142,144-198,200-221,224-228,230-237,239-255,257-289,291-335,337-387,389-414,416-442,444,446-478,480,482-503,505-534,536-585,589-622,624-634,636-654,656-690,692-733,735-783,785-801,803-813,815-866,868-956,958-992,994,996-999"/>
+<extrareasons reason="host-prohibited" count="32" proto="tcp" ports="23,82,91,111,199,222-223,229,238,256,290,336,388,415,445,479,481,504,535,586,588,623,635,655,691,734,784,802,814,867,957,1000"/>
+</extraports>
+<port protocol="tcp" portid="21"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="ftp" method="table" conf="3"/></port>
+<port protocol="tcp" portid="22"><state state="open" reason="syn-ack" reason_ttl="48"/><service name="ssh" method="table" conf="3"/></port>
+<port protocol="tcp" portid="53"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="domain" method="table" conf="3"/></port>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="http" method="table" conf="3"/></port>
+<port protocol="tcp" portid="110"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="pop3" method="table" conf="3"/></port>
+<port protocol="tcp" portid="143"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="imap" method="table" conf="3"/></port>
+<port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="https" method="table" conf="3"/></port>
+<port protocol="tcp" portid="587"><state state="open" reason="syn-ack" reason_ttl="48"/><service name="submission" method="table" conf="3"/></port>
+<port protocol="tcp" portid="993"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="imaps" method="table" conf="3"/></port>
+<port protocol="tcp" portid="995"><state state="open" reason="syn-ack" reason_ttl="47"/><service name="pop3s" method="table" conf="3"/></port>
+</ports>
+<times srtt="248971" rttvar="144419" to="826647"/>
+</host>
+<runstats><finished time="1746742231" timestr="Fri May  9 02:40:31 2025" summary="Nmap done at Fri May  9 02:40:31 2025; 1 IP address (1 host up) scanned in 46.41 seconds" elapsed="46.41" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.92 scan initiated Fri May  9 02:32:52 2025 as: &quot;C:\\Program Files (x86)\\Nmap\\nmap.exe&quot; -p 1-1000 -oX nmap-p.xml cari.com.tr -->
+<nmaprun scanner="nmap" args="&quot;C:\\Program Files (x86)\\Nmap\\nmap.exe&quot; -p 1-1000 -oX nmap-p.xml cari.com.tr" start="1746741772" startstr="Fri May  9 02:32:52 2025" version="7.92" xmloutputversion="1.05">
+<scaninfo type="syn" protocol="tcp" numservices="1000" services="1-1000"/>
+<verbose level="0"/>
+<debugging level="0"/>
+<hosthint><status state="up" reason="unknown-response" reason_ttl="0"/>
+<address addr="172.67.141.95" addrtype="ipv4"/>
+<hostnames>
+<hostname name="cari.com.tr" type="user"/>
+</hostnames>
+</hosthint>
+<host starttime="1746741773" endtime="1746742064"><status state="up" reason="echo-reply" reason_ttl="53"/>
+<address addr="172.67.141.95" addrtype="ipv4"/>
+<hostnames>
+<hostname name="cari.com.tr" type="user"/>
+</hostnames>
+<ports><extraports state="filtered" count="998">
+<extrareasons reason="no-response" count="998" proto="tcp" ports="1-79,81-442,444-1000"/>
+</extraports>
+<port protocol="tcp" portid="80"><state state="open" reason="syn-ack" reason_ttl="53"/><service name="http" method="table" conf="3"/></port>
+<port protocol="tcp" portid="443"><state state="open" reason="syn-ack" reason_ttl="53"/><service name="https" method="table" conf="3"/></port>
+</ports>
+<times srtt="168528" rttvar="25822" to="271816"/>
+</host>
+<runstats><finished time="1746742064" timestr="Fri May  9 02:37:44 2025" summary="Nmap done at Fri May  9 02:37:44 2025; 1 IP address (1 host up) scanned in 291.61 seconds" elapsed="291.61" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

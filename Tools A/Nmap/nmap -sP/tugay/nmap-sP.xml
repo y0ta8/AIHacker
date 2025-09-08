@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<?xml-stylesheet href="file:///C:/Program Files (x86)/Nmap/nmap.xsl" type="text/xsl"?>
+<!-- Nmap 7.92 scan initiated Fri May  9 09:26:57 2025 as: &quot;C:\\Program Files (x86)\\Nmap\\nmap.exe&quot; -sP -oX nmap-sP.xml tugay.com.tr -->
+<nmaprun scanner="nmap" args="&quot;C:\\Program Files (x86)\\Nmap\\nmap.exe&quot; -sP -oX nmap-sP.xml tugay.com.tr" start="1746766617" startstr="Fri May  9 09:26:57 2025" version="7.92" xmloutputversion="1.05">
+<verbose level="0"/>
+<debugging level="0"/>
+<host><status state="up" reason="syn-ack" reason_ttl="47"/>
+<address addr="93.113.62.168" addrtype="ipv4"/>
+<hostnames>
+<hostname name="tugay.com.tr" type="user"/>
+</hostnames>
+<times srtt="107000" rttvar="107000" to="535000"/>
+</host>
+<runstats><finished time="1746766633" timestr="Fri May  9 09:27:13 2025" summary="Nmap done at Fri May  9 09:27:13 2025; 1 IP address (1 host up) scanned in 16.89 seconds" elapsed="16.89" exit="success"/><hosts up="1" down="0" total="1"/>
+</runstats>
+</nmaprun>

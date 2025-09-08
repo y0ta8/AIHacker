@@ -1,0 +1,14 @@
+{
+    "tool": "passive_scan",
+    "target": "http://testphp.vulnweb.com",
+    "issues": [
+        {
+            "missing_headers": [
+                "X-Frame-Options",
+                "Content-Security-Policy",
+                "X-Content-Type-Options",
+                "Strict-Transport-Security"
+            ]
+        }
+    ]
+}

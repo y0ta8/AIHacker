@@ -1,0 +1,2 @@
+
+python: can't open file 'C:\\Users\\HP\\Desktop\\AiHacker\\Tools A\\sqlmap\\sqlmap.py': [Errno 2] No such file or directory

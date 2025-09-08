@@ -1,0 +1,5 @@
+# Nmap 7.92 scan initiated Fri May  9 09:23:14 2025 as: "C:\\Program Files (x86)\\Nmap\\nmap.exe" -sP -oN nmap-sP.txt cari.com.tr
+Nmap scan report for cari.com.tr (172.67.141.95)
+Host is up (0.11s latency).
+Other addresses for cari.com.tr (not scanned): 104.21.46.183
+# Nmap done at Fri May  9 09:23:15 2025 -- 1 IP address (1 host up) scanned in 0.40 seconds

@@ -1,0 +1,5 @@
+Hydra (https://github.com/vanhauser-thc/thc-hydra) starting at 2025-08-06 14:17:20
+[DATA] max 4 tasks per 1 server, overall 4 tasks, 4 login tries (l:1/p:4), ~1 try per task
+[DATA] attacking ssh://sftp-demo.rebex.net:22/
+[ERROR] could not connect to ssh://80.79.26.99:22 - Timeout connecting to 80.79.26.99
+ayah@y0ta-8:/mnt/c/Users/HP$
