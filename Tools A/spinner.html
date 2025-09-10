@@ -1,0 +1,20 @@
+<!-- Spinner -->
+<div id="spinner" style="display:none;">
+  <p>Running scan... ⏳</p>
+</div>
+
+<!-- Button to start scan -->
+<button onclick="startScan()">Start Scan</button>
+
+<script>
+function startScan() {
+    document.getElementById('spinner').style.display = 'block';
+    // Call backend scan endpoint
+    fetch('/run_scan')
+      .then(response => response.json())
+      .then(data => {
+          document.getElementById('spinner').style.display = 'none';
+          alert('Scan finished!');
+      });
+}
+</script>
